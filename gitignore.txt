@@ -1,0 +1,37 @@
+# Group 6 — Churn_Analysis_Project
+# Rename this file to exactly ".gitignore" (no extension) at the repository root.
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+env/
+venv/
+.venv/
+
+# Operating system cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Large media — video demonstrations are submitted via the unit's submission
+# channel rather than committed to the repository
+*.mov
+*.mp4
+*.avi
+*.mkv
+
+# Temporary Office lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
